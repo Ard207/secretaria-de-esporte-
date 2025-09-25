@@ -1,0 +1,284 @@
+/* =========================
+   Estilo Global
+========================= */
+body {
+ margin: 0;
+ font-family: Arial, sans-serif;
+ background: #d1e9f7;
+ color: #333;
+}
+
+/* =========================
+   Header
+========================= */
+header {
+ background: #5a9bd6;
+ color: white;
+ text-align: center;
+ padding: 25px 15px;
+}
+
+header h1 {
+ margin: 0 0 15px 0;
+ font-size: 2.2em;
+ letter-spacing: 1px;
+}
+
+nav {
+ display: flex;
+ justify-content: center;
+ gap: 10px;
+ flex-wrap: wrap;
+}
+
+.btn {
+ background: #78b4e3;
+ color: white;
+ border: none;
+ padding: 12px 20px;
+ border-radius: 8px;
+ font-size: 1em;
+ cursor: pointer;
+ transition: 0.3s;
+}
+
+.btn:hover {
+ background: #4d94d6;
+}
+
+/* =========================
+   Seções e Cards
+========================= */
+.info-section {
+ display: none;
+ max-width: 900px;
+ margin: 20px auto;
+ padding: 20px;
+ background: #fff;
+ border-radius: 10px;
+ box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.info-section.active {
+ display: block;
+}
+
+.card {
+ background: #f1f7ff;
+ border: 1px solid #cddff5;
+ border-radius: 10px;
+ padding: 15px 20px;
+ margin-bottom: 20px;
+}
+
+.card h3 {
+ margin-top: 0;
+ color: #2b5d9b;
+}
+
+.card ul {
+ margin: 10px 0;
+ padding-left: 20px;
+}
+
+.card p {
+ margin-top: 10px;
+ font-weight: bold;
+}
+
+/* =========================
+   Menu Hamburger
+========================= */
+.hamburger-menu {
+ position: absolute;
+ top: 20px;
+ right: 20px;
+ z-index: 1100;
+}
+
+.hamburger-btn {
+ background: #78b4e3;
+ color: white;
+ border: none;
+ padding: 10px 14px;
+ border-radius: 8px;
+ font-size: 1.3em;
+ cursor: pointer;
+ transition: 0.3s;
+}
+
+.hamburger-btn:hover {
+ background: #4d94d6;
+}
+
+.hamburger-content {
+ display: none;
+ position: absolute;
+ right: 0;
+ margin-top: 5px;
+ background: #f1f7ff;
+ border: 1px solid #cddff5;
+ border-radius: 8px;
+ box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+ padding: 10px;
+ flex-direction: column;
+ gap: 5px;
+}
+
+.hamburger-content button {
+ background: #78b4e3;
+ color: white;
+ border: none;
+ padding: 8px 12px;
+ border-radius: 6px;
+ cursor: pointer;
+ transition: 0.3s;
+}
+
+.hamburger-content button:hover {
+ background: #4d94d6;
+}
+
+/* =========================
+   Formulário
+========================= */
+.info-section form input, 
+.info-section form textarea, 
+.info-section form button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+#avaliacao {
+    max-width: 500px; /* Adicione esta linha */
+    text-align: center;
+}
+.info-section form button {
+  background: #78b4e3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.info-section form button:hover {
+  background: #4d94d6;
+}
+
+
+/* =========================
+   Estrelas de Avaliação
+========================= */
+.rating {
+ direction: rtl;
+ font-size: 2em;
+ unicode-bidi: bidi-override;
+ margin-bottom: 20px;
+}
+
+.rating input { display: none; }
+
+.rating label {
+ color: #ccc;
+ cursor: pointer;
+ transition: color 0.2s;
+}
+
+.rating input:checked ~ label,
+.rating label:hover,
+.rating label:hover ~ label {
+ color: #f5b301;
+}
+
+/* =========================
+   Responsividade
+========================= */
+@media (max-width: 600px) {
+ nav {
+  flex-direction: column;
+  align-items: center;
+ }
+
+ .info-section {
+  padding: 15px;
+ }
+
+ .card {
+  padding: 10px 15px;
+ }
+
+ .hamburger-menu {
+  top: 15px;
+  right: 15px;
+ }
+}
+
+.form-group-inline {
+  display: flex;
+  gap: 20px; /* Espaço entre os campos */
+  justify-content: center; /* Centraliza o grupo de campos */
+  flex-wrap: wrap; /* Permite que os campos quebrem a linha em telas menores */
+  margin-bottom: 15px; /* Espaço abaixo do grupo */
+}
+
+.form-group-inline > div {
+  flex: 1; /* Faz com que cada campo ocupe o espaço disponível igualmente */
+  min-width: 150px; /* Garante que os campos não fiquem muito pequenos */
+  text-align: left; /* Alinha o texto das labels à esquerda dentro de cada div */
+}
+
+.info-section form select {
+  border: 2px solid #5a9bd6; /* Borda mais grossa e com cor de destaque */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidade */
+  cursor: pointer; /* Indica que é um elemento clicável */
+}
+
+.form-group-inline {
+  display: flex;
+  gap: 20px; /* Espaço entre os campos */
+  justify-content: center; /* Centraliza o grupo de campos */
+  flex-wrap: wrap; /* Permite que os campos quebrem a linha em telas menores */
+  margin-bottom: 15px; /* Espaço abaixo do grupo */
+}
+
+.form-group-inline > div {
+  flex: 1; /* Faz com que cada campo ocupe o espaço disponível igualmente */
+  min-width: 150px; /* Garante que os campos não fiquem muito pequenos */
+  text-align: left; /* Alinha o texto das labels à esquerda dentro de cada div */
+}
+
+/* =========================
+   Rodapé
+========================= */
+footer {
+  background-color: #4d94d6;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px; /* Adiciona espaço acima do rodapé */
+}
+
+.footer-content p {
+  margin: 5px 0;
+  font-size: 0.9em;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #d1e9f7;
+  color: #333;
+  /* Novas propriedades para o rodapé fixo */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Nova regra para o conteúdo principal */
+main {
+  flex-grow: 1; /* Faz com que esta área ocupe todo o espaço extra */
+}
